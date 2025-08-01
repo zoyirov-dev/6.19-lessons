@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Minimalistik stillar */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: #fafafa;
+  color: #333;
+}
+
+/* Sodda button stillari */
+.btn {
+  @apply px-4 py-2 border rounded text-sm font-medium transition-colors;
+}
+
+.btn-primary {
+  @apply bg-white border-gray-300 text-gray-700 hover:bg-gray-50;
+}
+
+.btn-danger {
+  @apply bg-white border-red-300 text-red-600 hover:bg-red-50;
+}
+
+.btn-success {
+  @apply bg-white border-green-300 text-green-600 hover:bg-green-50;
+}
+
+/* Sodda input stillari */
+.input {
+  @apply w-full px-3 py-2 border border-gray-300 rounded text-sm focus:outline-none focus:border-gray-400;
+}
+
+/* Sodda card stillari */
+.card {
+  @apply bg-white border border-gray-200 rounded p-4;
+}
+
+/* Minimalistik shadow */
+.shadow-minimal {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
